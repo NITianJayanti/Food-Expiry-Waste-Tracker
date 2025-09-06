@@ -1,0 +1,40 @@
+ body {
+      font-family: Arial, sans-serif;
+      background: #f4f8fb;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+      color: #2b6777;
+    }
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    input, button {
+      padding: 10px;
+      margin: 5px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    button {
+      cursor: pointer;
+      background: #2b6777;
+      color: white;
+      border: none;
+    }
+    .item {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px;
+      margin: 5px 0;
+      border-radius: 5px;
+      color: white;
+    }
+    .fresh { background: #4CAF50; }
+    .near-expiry { background: #FFA500; }
+    .expired { background: #E74C3C; }
